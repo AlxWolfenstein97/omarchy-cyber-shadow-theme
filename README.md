@@ -10,7 +10,7 @@ What if your desktop matched that void-black pixel night — scarf red on the
 accents, platform cyan on the borders — instead of another flat dark mode that
 could belong to anyone? Hyprland’s active border runs the same dual-accent trick as
 Asphalt, HEV, Galuga, CS, Doom 2016, Eternal, Caged, KI, Rising, Stanley, SF6, T2D & USFIV:
-**scarf red → platform cyan** at 45°.
+**HP red → SP cyan** at 45°.
 
 Ninja-action theme for [Omarchy](https://omarchy.org/). Inspired by the look of
 *Cyber Shadow* — **not affiliated with Yacht Club Games or Mechanical Head
@@ -53,11 +53,11 @@ Coming back to it later? Pick **Cyber Shadow** in **Appearance > Theme**.
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and its lights flicker.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -129,12 +129,6 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 ```
 
 Each plugin's README covers installing and removing it on its own.
-
-Someone else's plugin, gladly:
-
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
@@ -216,6 +210,32 @@ Intros live in `backgrounds/intros/<wallpaper-stem>.mp4` and play when you
 switch to the theme or to that wallpaper. The loop lives in
 `backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
 battery, with animations off, or in a virtual machine).
+
+### Where the colors come from
+
+The main ones are measured on the game's own screenshots, menus and HUD
+where there is one:
+
+| Color | Where it's from |
+|-------|-----------------|
+| `accent` `#F23F1C` | The HP bar (`#D32903`), brightened for the screen |
+| `cyan` `#36C0FC` | The SP bar, and the ninja's armor; the second border color |
+| `yellow` `#FDB703` | The boss health bar |
+| `blue` `#6A8CFA` | The deeper armor blue (`#3461F8`), lifted |
+| `background` `#16191D` | From the first version |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. The last one is cropped from the game's wide banner art so it fills the screen. Where each one is from is in the
+[credits](#credits--legal-ish).
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
 
 </details>
 

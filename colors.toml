@@ -1,9 +1,9 @@
 mode = "dark"
 
-# Mekacity pack — scarf red + platform cyan on void black
+# Mekacity pack — HP red + SP cyan on void black
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY (cyber scarf was too dim on VGA).
-accent = "#FF3A45"
+accent = "#F23F1C"
 selection = "#5F2B33"
 muted = "#6A4A52"
 
@@ -17,22 +17,22 @@ dark_foreground = "#8A7E7A"
 light_foreground = "#C8C0B8"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(FF3A45ee) rgba(40D8F0ee) 45deg"
+hyprland_active_border = "rgba(F23F1Cee) rgba(36C0FCee) 45deg"
 hyprland_inactive_border = "rgba(3D464Faa)"
 
-red = "#F97B86"
-yellow = "#FBE48C"
+red = "#F5705A"
+yellow = "#FDB703"
 orange = "#FC9F64"
 green = "#85D885"
-cyan = "#40D8F0"
-blue = "#6AA6E1"
+cyan = "#36C0FC"
+blue = "#6A8CFA"
 magenta = "#ECA0BF"
 brown = "#8A4A3A"
 
-bright_red = "#FA969B"
-bright_yellow = "#FCF0AD"
+bright_red = "#F99583"
+bright_yellow = "#FED05C"
 bright_green = "#A2E49A"
-bright_cyan = "#80E8F8"
-bright_blue = "#8CBBEA"
+bright_cyan = "#7AD6FD"
+bright_blue = "#94ADFC"
 bright_magenta = "#F3B7CF"
 icon_mark = "#40D8F0"
