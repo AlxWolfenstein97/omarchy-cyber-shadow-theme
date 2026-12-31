@@ -63,6 +63,7 @@ Coming back to it later? Pick **Cyber Shadow** in **Appearance > Theme**.
 | 6 | A dash, leaving blue shadows |
 | 7 | Fighting through purple corruption |
 | 8 | Shadow himself, on green circuits |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark in 8-bit pixels with blue flames |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: the picture lands
