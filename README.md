@@ -65,10 +65,10 @@ Coming back to it later? Pick **Cyber Shadow** in **Appearance > Theme**.
 | 8 | Shadow himself, on green circuits |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
-Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and settles into place. The first one also has a calm
-loop, where the picture stays still
-while the blue flames flicker and the dragon's eyes flare.
+Each wallpaper but the last starts with a short intro clip: the picture lands
+as big 8-bit pixels, which then sharpen. The first one also has a calm loop,
+where the picture stays still while the blue flames flicker and the dragon's
+eyes flare.
 I'm mostly blind, so they look cool to me, but a well-sighted person might
 fairly call them trash. If that's you: swap in your own, or turn intros off
 with `omarchy theme bg intro disable`.
@@ -251,8 +251,8 @@ whole series. The last one is cropped from the game's wide banner art so it fill
 
 A small script of mine renders the clips. An intro ends on the exact
 wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
-too. In the loop the picture itself never moves, only light does. Omarchy's own
-Catppuccin clips set the bar for calm.
+too. In the loop the picture itself never moves, only light does. The idea of
+building the picture out of the dark comes from Omarchy's own Catppuccin clips.
 
 </details>
 
